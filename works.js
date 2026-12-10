@@ -27,5 +27,10 @@ const works=[
  'images/24.jpg',
  'images/25.jpg',
  'images/26.jpg',
- 'images/27.jpg'
+ 'images/27.jpg',
+ 'images/28.jpg',
+ 'images/29.jpg',
+ 'images/30.jpg',
+ 'images/31.jpg',
+ 'images/32.jpg'
 ];
