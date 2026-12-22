@@ -17,7 +17,7 @@ const works=[
  'images/14.jpg',
  'images/15.png',
  'images/16.png',
- 'images/17.png',
+ 'images/17.jpg',
  'images/18.jpg',
  'images/19.png',
  'images/20.png',
